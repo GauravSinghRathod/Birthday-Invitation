@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom right, #ffe4ec, #d0f0fd);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container {
+    padding: 20px;
+}
+
+
+.invitation-card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 400px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    text-align: center;
+    border: 3px dashed #ff69b4;
+}
+
+.invitation-card h1 {
+    font-size: 2em;
+    color: #e91e63;
+    margin-bottom: 10px;
+}
+
+.invitation-card h2 {
+    font-size: 1.5em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+
+.date, .time, .location {
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.message {
+    font-size: 1em;
+    color: #444;
+    margin: 20px 0;
+    line-height: 1.5;
+}
+
+.res {
+    font-size: 0.95em;
+    color: #555;
+    margin-top: 20px;
+}
+
+.res a {
+    color: #e91e63;
+    text-decoration: none;
+}
+
+
+.footer {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #e91e63;
+}
